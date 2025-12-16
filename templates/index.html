@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather App</title>
+    <head>
+    <title>Weather App</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+
+
+</head>
+
+<body class="sunny">
+
+<div class="app">
+    <h2>Weather App</h2>
+
+    <input type="text" id="city" placeholder="Enter city">
+    <button onclick="getWeather()">Get Weather</button>
+
+    <div class="result">
+        <div class="temp-row">
+            <span id="icon">☀️</span>
+            <h1 id="temp">-- °C</h1>
+        </div>
+
+        <p id="datetime">--</p>
+        <p id="feels">Feels like -- °C</p>
+        <p id="condition">Weather condition</p>
+        <p id="place">City</p>
+
+        <p>💧 Humidity: <span id="humidity">--</span>%</p>
+        <p>🌬️ Wind: <span id="wind">--</span> km/h</p>
+    </div>
+</div>
+
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>

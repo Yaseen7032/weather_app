@@ -1,0 +1,140 @@
+/* 🌍 BASE */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.6s ease;
+    background-size: cover;
+}
+
+/* 🧊 GLASS CARD */
+.app {
+    width: 360px;
+    padding: 20px;
+    border-radius: 22px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+    color: #130b0b;
+}
+
+/* 🔍 INPUT */
+input {
+    width: 90%;
+    padding: 12px;
+    border-radius: 14px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+/* 🔘 BUTTON */
+button {
+    margin-top: 12px;
+    padding: 10px 26px;
+    border-radius: 20px;
+    border: none;
+    background: linear-gradient(135deg, #007bff, #00c6ff);
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* 🌡 TEMP + ICON */
+.temp-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+#icon {
+    font-size: 42px;
+}
+
+#temp {
+    font-size: 52px;
+    margin: 0;
+}
+
+/* ⏰ DATE */
+#datetime {
+    font-size: 14px;
+    margin-top: 4px;
+    opacity: 0.85;
+}
+
+/* 📊 DETAILS */
+.result p {
+    margin: 6px 0;
+    font-size: 15px;
+}
+
+/* 🌤️ THEMES */
+
+/* ☀️ SUNNY */
+.sunny {
+    background: linear-gradient(180deg, #fad37e, #c4f9fc);
+}
+
+/* ☁️ CLOUDY */
+.cloudy {
+    background: linear-gradient(180deg, #bdc3c7, #2c3e50);
+    color: white;
+}
+
+/* 🌧️ RAINY */
+.rainy {
+    background: linear-gradient(180deg, #4b79a1, #283e51);
+    color: white;
+}
+
+/* ❄️ SNOW */
+.snowy {
+    background: linear-gradient(180deg, #e6dada, #274046);
+}
+
+/* 🌫️ FOG */
+.foggy {
+    background: linear-gradient(180deg, #757f9a, #d7dde8);
+}
+
+/* 🌙 NIGHT */
+.night {
+    background: linear-gradient(180deg, #0f2027, #203a43, #2c5364);
+    color: white;
+}
+
+/* 🌙☁️ CLOUDY NIGHT */
+.cloudy-night {
+    background: linear-gradient(180deg, #232526, #414345);
+    color: white;
+}
+
+/* 🌙🌧️ RAINY NIGHT */
+.rainy-night {
+    background: linear-gradient(180deg, #141e30, #243b55);
+    color: white;
+}
+
+/* 📱 MOBILE FIX */
+@media (max-width: 400px) {
+    .app {
+        width: 92%;
+    }
+}
